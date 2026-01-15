@@ -62,7 +62,7 @@ RE_Assign/
 
 *** 1️⃣ Clone the Repository
 ```bash
-git clone <link>
+git clone https://github.com/Ankit10M/RE_Assign.git
 cd RE_Assign
 
 *** 2️⃣ Install Dependencies 
